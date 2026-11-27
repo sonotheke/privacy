@@ -6,7 +6,7 @@ title: Privacy policy
 
 Last updated: November 27, 2026
 
-This policy covers the iPhone music app published by asdirk89 for self-hosted music servers (the final App Store name is not chosen yet). The app is a client for self-hosted music servers such as Navidrome. It is not made by or affiliated with the Navidrome project.
+This policy covers VaultWave, an iPhone music app published by asdirk89. It is a client for self-hosted music servers such as Navidrome, and it is not made by or affiliated with the Navidrome project.
 
 ## The short version
 
