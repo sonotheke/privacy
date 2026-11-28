@@ -6,7 +6,7 @@ title: Privacy policy
 
 Last updated: November 28, 2026
 
-This policy covers Sonotheke, an iPhone music app published by asdirk89. It is a client for music servers you run or use yourself: Navidrome, Plex and Jellyfin. It is not made by or affiliated with Navidrome, Plex or Jellyfin.
+This policy covers Sonotheke, an iPhone music app. It is a client for music servers you run or use yourself: Navidrome, Plex and Jellyfin. It is not made by or affiliated with Navidrome, Plex or Jellyfin.
 
 ## The short version
 
@@ -38,4 +38,4 @@ The app does not knowingly collect any data from anyone, including children.
 
 ## Changes and contact
 
-If this policy changes, the new version will be posted at this same address with a new date. Questions: open an issue in [this page's GitHub repository](https://github.com/asdirk89/navidrome-app-privacy/issues), or use Send Beta Feedback in TestFlight.
+If this policy changes, the new version will be posted at this same address with a new date. Questions: open an issue in [this page's GitHub repository](https://github.com/sonotheke/privacy/issues), or use Send Beta Feedback in TestFlight.
