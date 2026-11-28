@@ -10,7 +10,7 @@ This policy covers Sonotheke, an iPhone music app published by asdirk89. It is a
 
 ## The short version
 
-The app talks only to the music server you sign in to, plus plex.tv if you sign in with Plex (see below). The developer does not run any server for this app and receives none of your data. There are no accounts, ads, analytics, tracking or third-party SDKs that collect data.
+The app talks only to the music server you sign in to (Navidrome, Plex or Jellyfin), plus plex.tv if you sign in with Plex (see below). The developer does not run any server for this app and receives none of your data. There are no accounts, ads, analytics, tracking or third-party SDKs that collect data.
 
 ## What the app stores, and where
 
@@ -26,7 +26,7 @@ Signing out clears the cached library and deletes the saved Keychain secrets (fo
 
 ## What the app sends, and to whom
 
-- **Your music server.** The app sends sign-in tokens, library requests, playlist and favorite changes, and plays you made. A Navidrome server may forward plays to ListenBrainz or Last.fm, but only if you turned that on in your server.
+- **Your Navidrome server (only if you use Navidrome).** The app signs in with Navidrome's token method: each request carries a one-time token made from your password and a fresh random salt, so the password itself is never sent. The app also sends library requests, playlist and favorite changes, and plays you made. Your Navidrome server may forward plays to ListenBrainz or Last.fm, but only if you turned that on in your server.
 - **plex.tv (Plex, only if you use Plex).** To sign in, the app creates a sign-in PIN with plex.tv, you approve it on plex.tv in Safari, and the app receives your Plex account token. It then reads your Plex user name and the list of servers on your account. It sends plex.tv a random identifier for this install and the app's name. Your Plex server receives your play counts and star ratings. Plex's own privacy policy applies to plex.tv.
 - **Your Jellyfin server (only if you use Jellyfin).** Your password goes to your server once at sign-in. Afterwards the app uses only the token the server gives it.
 - **Apple, only through TestFlight while testing.** If you send feedback, screenshots or crash reports through TestFlight, Apple shares them with the developer under [Apple's TestFlight terms](https://www.apple.com/legal/internet-services/itunes/testflight/).
